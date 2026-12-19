@@ -1,0 +1,147 @@
+[hidden] {
+    display:none !important;
+}
+
+body {
+    background: #0d1b2e;
+    color: white;
+    text-align: center;
+    font-family: cursive;
+    font-size: min(4vw, 22px);
+}
+
+h1 {
+    font-size: min(6vw, 40px);
+    color: white;
+    text-align: center;
+}
+
+#tree {
+    position:relative;
+    width: fit-content;
+    margin: 16px auto;
+}
+
+#treeImg {
+    display: block;
+    max-width: min(40vw, 300px);
+    height: auto;
+}
+
+#tree.placing {
+    outline: 3px dashed gold;
+}
+
+button {
+    font-family: initial;
+    font-size: min(3vw, 18px);
+    padding: min(2vw, 12px) min(2vw, 20px);
+    margin: min(4vw, 20px) 1vw;
+    border: 0;
+    border-radius: 100px;
+}
+
+.gift {
+    position: absolute;
+    width: 10%;
+    transform: translate(-50%, -50%);
+}
+
+.gift:hover { 
+    transform: translate(-50%, -50%) scale(1.2); 
+}
+
+#tree.placing .gift {
+    pointer-events: none;
+}
+
+dialog {
+    width: min(420px, 92vw);
+    border: 0;
+    border-radius: 16px;
+    padding: 20px;
+    background: white;
+    color: black;
+    text-align: left;
+    font-size: 1rem;
+    max-width: 60vh;
+    
+}
+
+label, .label { 
+    display: block; 
+    margin: 14px 0 6px; 
+    font-weight: bold; 
+    
+}
+
+input[type="text"], textarea {
+    width: 80%;
+    padding: 10px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 2px solid #c9b98a;
+    border-radius: 8px;
+}
+
+#namehere {
+    padding: 4px;
+    font-size: 1rem;
+    font-family: inherit;
+    border: 2px solid #c9b98a;
+    border-radius: 8px;
+}
+
+.outline { 
+    background: transparent; 
+    color:rgba(37, 35, 35, 0.767); 
+    border: 2px solid;
+}
+
+#buttooncancel {
+    color: white;
+}
+
+.note {
+    font-size: .7rem;
+    opacity: .8;
+}
+
+#picker { 
+    display: flex; 
+    flex-wrap: wrap; 
+    gap: 8px; 
+}
+
+#picker label { 
+    margin: 0;  
+}
+
+#picker input { 
+    position: absolute; opacity: 0; 
+}
+
+#picker img {
+    width: 56px;
+    height: 56px;
+    padding: 4px;
+    object-fit: contain;
+    border: 3px solid transparent;
+    border-radius: 12px;
+    cursor: pointer;
+}
+
+#picker input:checked + img { 
+    border-color: green; 
+    background: #e5f3e9;
+}
+
+#readingmessage { 
+    text-align: center; 
+}
+
+#seemessage { 
+    font-size: 1.3rem;
+    white-space: pre-wrap; 
+    word-break: break-word; 
+}

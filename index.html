@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>gifting tree !!</title>
+        <link rel="stylesheet" href="main.css">
+    </head>
+    <body>
+        <h1> GIFTS HOORAY :D</h1>
+        <p id="count">0 gifts!</p>
+
+        <p id="hint" hidden>tap the tree where you want your gift!</p>
+        <div id="tree">
+            <img id="treeImg" src="tree.png">
+        </div>
+
+        <button id="buttoon">leave me a gift!</button>
+        <button id="buttooncancel" class="outline" hidden>cancel :[</button>
+            
+        <dialog id="boxwrite">
+            <form id="form">
+                <h2>gimme gift >:]</h2>
+                <p>pick a gift!</p>
+                <div id="picker">
+                    <label><input type="radio" name="gift" value="gift1.png" checked><img src="gift1.png"></label>
+                    <label><input type="radio" name="gift" value="gift2.png"><img src="gift2.png"></label>
+                    <label><input type="radio" name="gift" value="gift3.png"><img src="gift3.png"></label>
+                </div>
+
+                <label for="namehere">you name</label>
+                <input id="namehere" maxlength="50" required></input>
+
+                <label for="messagehere">message NOW</label>
+                <textarea id="messagehere" maxlength="400" required></textarea>
+
+                <p class="note">everyone who visits this page can read these messages :]</p>
+
+                <button type="submit">hang gift on tree :D</button>
+                <button type="button" id="cancelform" class="outline">cancel...</button>
+            </form>
+        </dialog>
+
+        <dialog id="readingmessage">
+            <img id="giftread" width="80">
+            <p id="seemessage"></p>
+            <p id="seename" class="note"></p>
+            <button id="closingbutton" class="outline">close...</button>
+        </dialog>
+
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+        <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+        <script src="script.js"></script>
+    </body>
+</html>
